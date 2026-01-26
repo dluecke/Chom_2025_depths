@@ -2,7 +2,7 @@
 # across 2025 phased diploid Cochliomyia hominivorax assembly
 library(cowplot)
 
-setwd("C:/Users/david.luecke/Code/R-Fly_Comparative_Genomics/Chom2025_depth/")
+setwd("C:/Users/david.luecke/Code/Chom_2025_depths/")
 
 source("ScaffoldDepth-FUNCTIONS.R")
 

@@ -8,6 +8,8 @@
 # Showing alignments separately for autosomes, X chromosome, and Y chromosome
 library(tidyverse)
 
+setwd("C:/Users/david.luecke/Code/Chom_2025_depths/")
+
 # FUNCTIONS
 ##### 
 # function to list dfs of match coordinates and sequence ref/qry lengths ("breaks")
